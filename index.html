@@ -4108,5 +4108,31 @@ window.addEventListener('DOMContentLoaded', () => {
  document.getElementById('calcSamui').addEventListener('input', () => calculateTax('Samui', 1.177));
  document.getElementById('calcBali').value = '';
  document.getElementById('calcBali').addEventListener('input', () => calculateTax('Bali', 1.155));
+
+ const exclusiveToggleIds = [
+  'respondioWithTemplate',
+  'respondioWithoutTemplate',
+  'emailProposalToggle',
+  'respondioProposalToggle',
+  'hubspotToggle',
+  'agentEmailToggle',
+  'agentRespondioToggle'
+ ];
+ exclusiveToggleIds.forEach(id => {
+  const el = document.getElementById(id);
+  if (el) {
+   el.addEventListener('change', function() {
+    if (this.checked) {
+     exclusiveToggleIds.forEach(otherId => {
+      if (otherId !== id) {
+       const otherEl = document.getElementById(otherId);
+       if (otherEl) otherEl.checked = false;
+      }
+     });
+    }
+   });
+  }
+ });
+
 });
 </script></body></html>
