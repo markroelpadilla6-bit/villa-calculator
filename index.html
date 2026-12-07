@@ -3603,6 +3603,19 @@ function getVillaUrl(villaName) {
 }
 
 function gen(){
+  let checkInVal = document.getElementById('checkIn').value;
+  let checkOutVal = document.getElementById('checkOut').value;
+  let nightsVal = document.getElementById('nights').value;
+  let confirmMsg = "Please confirm before generating:\n\n";
+  if (checkInVal && checkOutVal) {
+    confirmMsg += "Check-in: " + checkInVal + "\nCheck-out: " + checkOutVal + "\n";
+  } else {
+    confirmMsg += "Dates: Not set\n";
+  }
+  confirmMsg += "Number of Nights: " + nightsVal + "\n\nIs the date or number of nights correct?";
+  if (!confirm(confirmMsg)) {
+    return;
+  }
  try {
   let nightsInput = document.getElementById('nights').value;
   let nights = parseInt(nightsInput, 10);
