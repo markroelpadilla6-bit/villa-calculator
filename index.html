@@ -1143,6 +1143,23 @@ const emailProposalTemplates = {
 </ul><b>Villa Features:</b> *Beachfront, Infinity Swimming pool with shallow ends for kids, Kayaks & Paddle boards, Ping Pong Table and Yoga Deck.<br><br>
 <b>Terms:</b> click the link to view the Villa's <a href="https://www.theluxurysignature.com/Hinyai-Terms-and-Conditions.pdf" target="_blank">Terms & Conditions</a>. Kindly note that a waiver of liability form is required to be signed prior to arrival.`,
 
+ "villasang": `<b><a href="https://www.theluxurysignature.com/property/villa-sang-koh-samui/" target="_blank">Villa Sang</a> - Taling Ngam Beach</b><br>
+{rateTableHtml}<br>
+<b><u>Inclusions:</u></b>
+<ul style="margin: 8px 0 12px 20px; padding-left: 20px;">
+<li>Exclusive use of Villa Sang*</li>
+<li>Taxes and Service Charges</li>
+<li>Two-way airport transfers on same flight.</li>
+<li>Daily Breakfast between 7AM to 11AM</li>
+<li>Welcome drink, cold towel and fruit basket on arrival.</li>
+<li>Wireless Internet access.</li>
+<li>Turndown service</li>
+<li>A team of full-time staff at your service including a villa manager, chef, housekeepers.</li>
+<li>Our chef will do all of your grocery shopping and prepare your meals. All items are charged based on market cost and procurement fees of 20% and subject to 7% VAT.</li>
+<li>Guest Experience services<br></li>
+</ul><b>Villa Features:</b> *Infinity swimming pool with shallow end for kids, TV Lounge, Spa, Book and board games and Parking area.<br><br>
+<b>Terms:</b> Click the link to view the Villa's <a href="https://www.theluxurysignature.com/SANG-Terms-and-Conditions.pdf" target="_blank">Terms & Conditions</a>. Note that a refundable security deposit of US$ 2,500 is required in any currency, and may be paid via Credit Card 2 days before arrival.`,
+
  "villaakatsuki": `<b><a href="https://www.theluxurysignature.com/property/villa-akatsuki-koh-samui/" target="_blank">Villa Akatsuki</a> - Lipa Noi Beach</b><br>
 {rateTableHtml}<br>
 <span style="color:#0000ee; font-style:italic; font-weight:bold;">We are pleased to offer you a special discount voucher of US$XXX that you may use for booking this villa valid for 5 days.</span><br>
@@ -3244,6 +3261,7 @@ const villaDatabase = {
  "villaacacia": { displayName: "Villa Acacia", location: "Maenam Beach", url: "https://theluxurysignature.com/Villa-Acacia-Koh-Samui.pdf", desc: "Beachfront, L Shaped Swimming pool, Netflix, Access to Estate Gym, Kayaks", voucher: standardVoucherText },
  "villafrangipani": { displayName: "Villa Frangipani", location: "Maenam Beach", url: "https://theluxurysignature.com/Villa-Frangipani-Samui.pdf", desc: "Beachfront, L Shaped Swimming pool, Netflix, Access to Estate Gym, Kayaks", voucher: standardVoucherText },
  "villagardenia": { displayName: "Villa Gardenia", location: "Maenam Beach", url: "https://www.theluxurysignature.com/Villa-Gardenia-Koh-Samui.pdf", desc: "Beachfront, Swimming pool, Netflix, Access to Estate Gym, Kayaks", voucher: standardVoucherText },
+ "villasang": { displayName: "Villa Sang", location: "Taling Ngam Beach", url: "https://www.theluxurysignature.com/property/villa-sang-koh-samui/", desc: "Infinity swimming pool with shallow end for kids, TV Lounge, Spa, Book and board games and Parking area. This includes two-way airport transfers on the same flight, welcome drink, cold towel, fruit baskets on arrival and Daily breakfast between 7AM to 11AM." },
  "grandcliffnusadua": { displayName: "Grand Cliff", location: "Nusa Dua", url: "https://www.theluxurysignature.com/property/villa-grand-cliff-nusa-dua-bali/", desc: "", voucher: standardVoucherText },
  "villaagung": { displayName: "Villa Agung", location: "Ubud", url: "https://www.theluxurysignature.com/property/villa-agung-bali/", desc: "", voucher: standardVoucherText },
  "villaakashi": { displayName: "Villa Akashi", location: "Canggu Pererenan", url: "https://www.theluxurysignature.com/property/villa-akashi-bali/", desc: "", voucher: standardVoucherText },
@@ -3726,7 +3744,7 @@ function gen(){
       partsCalculated.push(res);
 
       let cleanKey = cleanVillaKey(res.villa);
-      const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia'];
+      const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
       const baliList = ['villabogor', 'villamarang', 'villatjitrap', 'villaagung', 'villacasaevaliza', 'villadesindesi', 'villadesindesii', 'grandcliffnusadua', 'villasoham', 'villalilibel', 'villalulito', 'villanica', 'villaninielly', 'villanorbu', 'villarose', 'villathepala', 'villasan', 'villasemarapura', 'villasesehi', 'villasesehii', 'villawinduasri', 'villawindusari', 'villazelie', 'villaambra', 'villaakashi', 'villakapungkur', 'villanagshampa', 'villacendrawasih', 'villanoku', 'villaambar', 'villachintamani', 'villajamadara', 'villanora', 'villapawana', 'villasantaisorga', 'villatamarama'];
       if (baliList.includes(cleanKey)) {
        hasBaliVilla = true;
@@ -3937,7 +3955,7 @@ function gen(){
     let res = processVillaPart(line, nights);
     if (res) {
      let cleanKey = cleanVillaKey(res.villa);
-     const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia'];
+     const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
      const baliList = ['villabogor', 'villamarang', 'villatjitrap', 'villaagung', 'villacasaevaliza', 'villadesindesi', 'villadesindesii', 'grandcliffnusadua', 'villasoham', 'villalilibel', 'villalulito', 'villanica', 'villaninielly', 'villanorbu', 'villarose', 'villathepala', 'villasan', 'villasemarapura', 'villasesehi', 'villasesehii', 'villawinduasri', 'villawindusari', 'villazelie', 'villaambra', 'villaakashi', 'villakapungkur', 'villanagshampa', 'villacendrawasih', 'villanoku', 'villaambar', 'villachintamani', 'villajamadara', 'villanora', 'villapawana', 'villasantaisorga', 'villatamarama'];
      if (baliList.includes(cleanKey)) {
       hasBaliVilla = true;
