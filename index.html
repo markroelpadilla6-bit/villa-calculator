@@ -137,6 +137,15 @@ td{border:1px solid #000;padding:8px 12px;background:#fff;font-size:14px;font-we
  </div>
 </div>
 
+<div class="calc-section">
+ <h3>Villa Name Generator</h3>
+ <p style="font-size:13px; color:#555; margin:4px 0 10px 0;">Enter villa name in the input box.</p>
+ <textarea id="villaLinkInput" style="height:100px;" placeholder="e.g.&#10;amarapura&#10;amann&#10;sangsuri 3"></textarea><br>
+ <button type="button" class="btn-gen" id="genLinkBtn">Generate</button>
+ <button type="button" class="btn-clear" id="clearLinkBtn">Clear All</button>
+ <div id="villaLinkOut" style="margin-top:12px; font-size:14px; line-height:1.8;"></div>
+</div>
+
 <div class="footer-credit">by: Mark Roel Padilla</div>
 <div class="footer-credit">Powered by: Gemini AI</div>
 
@@ -3239,8 +3248,7 @@ const villaDatabase = {
  "villahinyai": { displayName: "Villa Hinyai", location: "Lamai Beach", url: "https://www.theluxurysignature.com/property/villa-hinyai-koh-samui/", desc: "Beachfront, Infinity Swimming pool with shallow ends for kids, Kayaks & Paddle boards, Ping Pong Table and Yoga Deck.", voucher: standardVoucherText },
  "villasairee": { displayName: "Villa Sairee", location: "Laem Sor", url: "https://www.theluxurysignature.com/property/villa-sairee-koh-samui/", desc: "Beachfront, Infinity Swimming Pool with Shallow ends for kids, Spacious Lawn, Tennis Court, Ping Pong Table, Kid's Trampoline, Badminton, Football, Boule, Friska, and Kayaks.", voucher: standardVoucherText },
  "villasuriya": { displayName: "Villa Suriya", location: "Laem Sor Beach", url: "https://luxesamui.com/villas/villa-suriya-koh-samui/", desc: "Beachfront Property, Infinity Swimming Pool, Kids Swimming Pool, Spa Room, Fitness Room, Games, Pool Table, Table Tennis, Foosball, Sunken Library, Giant Chess Board and Beach Volleyball equipment.", voucher: standardVoucherText },
- "villasangsuri2": { displayName: "Villa Sangsuri 2", location: "Chaweng Beach", url: "https://theluxurysignature.com/Villa-Sangsuri-2-Koh-Samui.pdf", desc: "Beachfront Property, 2 Swimming Pools, Oversized Jacuzzi, Shared Gym, Spa or Massage Sala, Large Lawn for Badminton and Other Games, Ping pong table, Kayaks and Stand-up Paddle Boards, Outdoor/Beachfront Cinema.", voucher: standardVoucherText },
- "villasangsuri3": { displayName: "Villa Sangsuri 3", location: "Chaweng Beach", url: "https://luxesamui.com/villas/villa-sangsuri-3/", desc: "Beachfront Property, 2-meter Infinity Pool, Outdoor and Indoor Jacuzzis, Shared Gym, Large Lawn for Badminton and Other Games, Ping pong table, Kayaks and Stand-up Paddle Boards, Outdoor/Beachfront Cinema.", voucher: standardVoucherText },
+  "villasangsuri3": { displayName: "Villa Sangsuri 3", location: "Chaweng Beach", url: "https://luxesamui.com/villas/villa-sangsuri-3/", desc: "Beachfront Property, 2-meter Infinity Pool, Outdoor and Indoor Jacuzzis, Shared Gym, Large Lawn for Badminton and Other Games, Ping pong table, Kayaks and Stand-up Paddle Boards, Outdoor/Beachfront Cinema.", voucher: standardVoucherText },
  "villasamlarn": { displayName: "Villa Samlarn", location: "Lipa Noi Beach", url: "https://luxesamui.com/villas/villa-samlarn-koh-samui/", desc: "Direct access to the beach, Expansive Swimming Pool with built-in Jacuzzi, Shared Gym and Sauna within the Estate, Books and Board Games, Kayaks.", voucher: standardVoucherText },
  "villachi": { displayName: "Villa Chi", location: "Mae Nam Beach", url: "https://www.theluxurysignature.com/property/villa-chi-koh-samui/", desc: "Beachfront, Lap Pool with Jacuzzi, Beachfront Massage Sala, Air-conditioned Spa Room, Gym, Shuffleboard, Pool Table, Ping pong table, Electri Mahjong, and 3-person Hobie ocean kayak.", voucher: standardVoucherText },
  "elementof8": { displayName: "Element of 8", location: "Laem Sor", url: "https://www.theluxurysignature.com/property/element-of-8-koh-samui/", desc: "Saltwater Pool, 2 Open Plan Show Kitchen with an Island Bar and Wine Fridge, Board games, Pool Toys, Sea Kayaks, Paddle Boards, Private Gym with Training Machines, Weights and Yoga Mats, BBQ facilities and Ping pong table (upon request).", voucher: standardVoucherText },
@@ -3744,7 +3752,7 @@ function gen(){
       partsCalculated.push(res);
 
       let cleanKey = cleanVillaKey(res.villa);
-      const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
+      const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
       const baliList = ['villabogor', 'villamarang', 'villatjitrap', 'villaagung', 'villacasaevaliza', 'villadesindesi', 'villadesindesii', 'grandcliffnusadua', 'villasoham', 'villalilibel', 'villalulito', 'villanica', 'villaninielly', 'villanorbu', 'villarose', 'villathepala', 'villasan', 'villasemarapura', 'villasesehi', 'villasesehii', 'villawinduasri', 'villawindusari', 'villazelie', 'villaambra', 'villaakashi', 'villakapungkur', 'villanagshampa', 'villacendrawasih', 'villanoku', 'villaambar', 'villachintamani', 'villajamadara', 'villanora', 'villapawana', 'villasantaisorga', 'villatamarama'];
       if (baliList.includes(cleanKey)) {
        hasBaliVilla = true;
@@ -3955,7 +3963,7 @@ function gen(){
     let res = processVillaPart(line, nights);
     if (res) {
      let cleanKey = cleanVillaKey(res.villa);
-     const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri2', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
+     const samuiList = ['villaraku', 'villaanavaya', 'villahin', 'villaakatsuki', 'villapraana', 'villatheview', 'villapuri', 'villariva', 'villaamylia', 'villaemerald', 'villamiabeach', 'villamiapalm', 'beachfrontparadise', 'villamaliya', 'villaasan', 'villahinyai', 'villasairee', 'villasuriya', 'villasangsuri3', 'villasamlarn', 'villachi', 'elementof8', 'villainasia', 'tawantok1', 'tawantok2', 'villathansamaay', 'villamiaocean', 'villakohkoon', 'villalotus', 'theresidencesila', 'theresidencewayu', 'villahibiscus', 'villalotusmiska', 'villawaterlily', 'villasiritarar', 'villakelapa', 'villaacacia', 'villafrangipani', 'villagardenia', 'villasang'];
      const baliList = ['villabogor', 'villamarang', 'villatjitrap', 'villaagung', 'villacasaevaliza', 'villadesindesi', 'villadesindesii', 'grandcliffnusadua', 'villasoham', 'villalilibel', 'villalulito', 'villanica', 'villaninielly', 'villanorbu', 'villarose', 'villathepala', 'villasan', 'villasemarapura', 'villasesehi', 'villasesehii', 'villawinduasri', 'villawindusari', 'villazelie', 'villaambra', 'villaakashi', 'villakapungkur', 'villanagshampa', 'villacendrawasih', 'villanoku', 'villaambar', 'villachintamani', 'villajamadara', 'villanora', 'villapawana', 'villasantaisorga', 'villatamarama'];
      if (baliList.includes(cleanKey)) {
       hasBaliVilla = true;
@@ -4164,6 +4172,8 @@ function clearAll() {
  document.getElementById('outPhuket').innerHTML = 'Result: US$ 0.00';
  document.getElementById('outSamui').innerHTML = 'Result: US$ 0.00';
  document.getElementById('outBali').innerHTML = 'Result: US$ 0.00';
+ document.getElementById('villaLinkInput').value = '';
+ document.getElementById('villaLinkOut').innerHTML = '';
 }
 
 function calculateTax(key, divisor) {
@@ -4196,6 +4206,64 @@ window.addEventListener('DOMContentLoaded', () => {
  document.getElementById('calcSamui').addEventListener('input', () => calculateTax('Samui', 1.177));
  document.getElementById('calcBali').value = '';
  document.getElementById('calcBali').addEventListener('input', () => calculateTax('Bali', 1.155));
+
+ function generateVillaLinks() {
+  const raw = document.getElementById('villaLinkInput').value.trim();
+  const outEl = document.getElementById('villaLinkOut');
+  if (!raw) {
+   outEl.innerHTML = '<span style="color:#ff0000;">Please enter at least one villa name.</span>';
+   return;
+  }
+  const lines = raw.split(/\n+/);
+  let results = [];
+  lines.forEach(line => {
+   line = line.trim();
+   if (!line) return;
+   let parts = line.includes('+') ? line.split('+') : line.split(',');
+   let lineLinks = [];
+   parts.forEach(part => {
+    let cleanPart = part.replace(/^[\/*]+/, '').trim();
+    if (!cleanPart) return;
+    let dbRec = findDatabaseRecord(cleanPart);
+    let url = getVillaUrl(cleanPart);
+    let displayName = dbRec ? dbRec.displayName : null;
+
+    if (!displayName) {
+     let tplKey = findTemplateKey(cleanPart);
+     if (tplKey && emailProposalTemplates[tplKey]) {
+      let m = emailProposalTemplates[tplKey].match(/<b>(?:<a[^>]*>|<span[^>]*>)?([^<]+)(?:<\/a>|<\/span>)?/i);
+      if (m) displayName = m[1].trim();
+     }
+    }
+    if (!displayName) {
+     let agentKey = findAgentTemplateKey(cleanPart);
+     if (agentKey && agentProposalTemplates[agentKey]) {
+      let m = agentProposalTemplates[agentKey].match(/<b>(?:<a[^>]*>|<span[^>]*>)?([^<]+)(?:<\/a>|<\/span>)?/i);
+      if (m) displayName = m[1].trim();
+     }
+    }
+    if (!displayName) {
+     displayName = cleanPart;
+    }
+
+    if (url && url !== '#') {
+     lineLinks.push(`<b><a href="${url}" target="_blank" style="color:#0000ee; text-decoration:underline;">${displayName}</a></b>`);
+    } else {
+     lineLinks.push(`<b>${displayName}</b> <span style="color:#ff0000; font-size:12px;">(Link not found)</span>`);
+    }
+   });
+   if (lineLinks.length > 0) {
+    results.push(lineLinks.join(' + '));
+   }
+  });
+  outEl.innerHTML = results.join('<br>');
+ }
+
+ document.getElementById('genLinkBtn').addEventListener('click', generateVillaLinks);
+ document.getElementById('clearLinkBtn').addEventListener('click', () => {
+  document.getElementById('villaLinkInput').value = '';
+  document.getElementById('villaLinkOut').innerHTML = '';
+ });
 
  const exclusiveToggleIds = [
   'respondioWithTemplate',
