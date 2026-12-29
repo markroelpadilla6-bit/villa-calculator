@@ -1038,7 +1038,7 @@ const emailProposalTemplates = {
 </ul><b>Villa Features:</b> *Beachfront, Infinity Swimming pool with cocktail bar, Table Tennis, Board Games, Lawn Area, Kayaks, Paddle Board, Barbecue area.<br><br>
 <b>Terms:</b> click the link to view the Villa's <a href="https://www.theluxurysignature.com/NAAM-SAWAN-Terms-and-Conditions.pdf" target="_blank">Terms & Conditions</a>. “Waiver of Liability” will is required to be completed prior to arrival.`,
 
- "villapaatalee": `<b><a href="https://www.theluxurysignature.com/property/villa-paa-talee-phuket/" target="_blank">Villa Paa Talee</a> - Millionaire's Mile, Kamala</b><br><br>
+ "villapaatalee": `<b><a href="https://www.theluxurysignature.com/property/villa-paa-talee-phuket/" target="_blank">Villa Paa Talee</a> - Millionaire's Mile, Kamala</b><br>
 <span style="color:#ff0000; font-weight:bold;">If proposal is for 7 bedrooms or less:</span><br>
 <span style="color:#ff0000; font-style:italic;">*Kindly note that you are free to choose any of the 7 bedrooms which are on the main building. If you wish to use bedrooms 8 or 9, a corresponding additional fee would apply.</span><br>
 {rateTableHtml}<br>
@@ -4034,7 +4034,7 @@ function gen(){
           // If helper removed everything, keep empty
           if (voucherText.includes('XXX')) voucherText = '';
         }
-        let voucherHtml = voucherText ? `<div class="respondio-voucher">${voucherText}</div>` : '';
+        let voucherHtml = voucherText ? `<br><div class="respondio-voucher">${voucherText}</div>` : '';
         let villaHeader = `<div class="plain-text-line">${template.displayName} - ${template.location}</div><div class="plain-text-line"><a href="${template.url}" target="_blank">${template.url}</a></div><br>`;
         let descBlock = `<br><div style="font-size:14px; color:#111; margin-top:10px; line-height:1.5;">*${template.desc}</div>`;
 
